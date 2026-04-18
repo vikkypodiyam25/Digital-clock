@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(211, 211, 194);
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/back_our/20190621/ourmid/pngtree-men-s-luxury-watch-black-banner-image_182858.jpg");
+    width: auto;
+    justify-content: center;
+    padding: 100px;
+}
+
+.container{
+    background: linear-gradient(rgb(241, 89, 14),white,rgb(44, 22, 22));
+    height: 450px;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 1000px;
+    box-shadow: 5px 20px 20px 10px rgb(99, 168, 208);
+    text-align: center;
+    font-size: 15px;
+}
+
+.container:hover{
+    background: linear-gradient(rgb(59, 14, 241),rgb(121, 113, 113),rgb(115, 7, 204));
+    box-shadow: 10px 5px 20px 10px rgb(229, 229, 229);
+    
+}
+
+.rocky{
+    padding: 5px;
+    margin: 10px;
+}
+
+button{
+    padding: 10px;
+    margin: 20px;
+    width: 80px;
+    border-radius: 20px;
+}
+
+button:hover{
+
+    background-color: rgb(13, 233, 28);
+    color: white;
+    transform: scale(1.2);
+    transition: 0.5s;
+}
+
+h2{
+    font-size: 40px;
+}
+
+h1{
+    font-size: 50px;
+}
